@@ -57,7 +57,7 @@ Pass parameters as keyword arguments and catch the `runapi.qwen_2` error classes
 - Pricing and rate limits: https://runapi.ai/models/qwen-2/text-to-image
 - Provider comparison: https://runapi.ai/providers/alibaba
 - Full catalog: https://runapi.ai/models
-- Repository: https://github.com/runapi-ai/qwen2-sdk
+- Repository: https://github.com/runapi-ai/qwen-2-sdk
 
 ## License
 
