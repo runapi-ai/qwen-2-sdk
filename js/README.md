@@ -28,7 +28,7 @@ RunAPI-generated file URLs are temporary. Download and store generated images, v
 
 ## Language notes
 
-Use the TypeScript types in `src/types.ts` and the resource classes under `src/resources` when building image applications. The available resources are `textToImage`, `remixImage`, and `editImage`. Keep `RUNAPI_API_KEY` in the environment or your secret manager; never commit API keys or callback secrets.
+Use the TypeScript types in `src/types.ts` and the resource classes under `src/resources` when building image applications. The available resources are `textToImage` and `editImage`. Keep `RUNAPI_API_KEY` in the environment or your secret manager; never commit API keys or callback secrets.
 
 ## Links
 
@@ -38,7 +38,7 @@ Use the TypeScript types in `src/types.ts` and the resource classes under `src/r
 - Pricing and rate limits: https://runapi.ai/models/qwen-2/text-to-image
 - Provider comparison: https://runapi.ai/providers/alibaba
 - Full catalog: https://runapi.ai/models
-- Repository: https://github.com/runapi-ai/qwen2-sdk
+- Repository: https://github.com/runapi-ai/qwen-2-sdk
 
 ## License
 
