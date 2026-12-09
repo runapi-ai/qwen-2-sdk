@@ -7,7 +7,7 @@ This README is the Go package guide inside the public `qwen-2-sdk` repository. F
 ## Install
 
 ```bash
-go get github.com/runapi-ai/qwen2-sdk/go@latest
+go get github.com/runapi-ai/qwen-2-sdk/go@latest
 ```
 
 ## Quick start
@@ -32,7 +32,7 @@ RunAPI-generated file URLs are temporary. Download and store generated images, v
 
 ## Language notes
 
-Use the public Go module with `github.com/runapi-ai/core-sdk/go` options when building image services, CLIs, or workers. The available resources are `TextToImage`, `RemixImage`, and `EditImage`. Keep `RUNAPI_API_KEY` in the environment or your secret manager; never commit API keys or callback secrets.
+Use the public Go module with `github.com/runapi-ai/core-sdk/go` options when building image services, CLIs, or workers. The available resources are `TextToImage` and `EditImage`. Keep `RUNAPI_API_KEY` in the environment or your secret manager; never commit API keys or callback secrets.
 
 ## Links
 
@@ -42,7 +42,7 @@ Use the public Go module with `github.com/runapi-ai/core-sdk/go` options when bu
 - Pricing and rate limits: https://runapi.ai/models/qwen-2/text-to-image
 - Provider comparison: https://runapi.ai/providers/alibaba
 - Full catalog: https://runapi.ai/models
-- Repository: https://github.com/runapi-ai/qwen2-sdk
+- Repository: https://github.com/runapi-ai/qwen-2-sdk
 
 ## License
 
