@@ -12,7 +12,6 @@ public final class EditImageParams {
   private final String aspectRatio;
   private final String outputFormat;
   private final Integer seed;
-  private final Boolean enableSafetyChecker;
   private final String callbackUrl;
 
   private EditImageParams(Builder builder) {
@@ -22,7 +21,6 @@ public final class EditImageParams {
     this.aspectRatio = builder.aspectRatio;
     this.outputFormat = builder.outputFormat;
     this.seed = builder.seed;
-    this.enableSafetyChecker = builder.enableSafetyChecker;
     this.callbackUrl = builder.callbackUrl;
   }
 
@@ -45,7 +43,6 @@ public final class EditImageParams {
     raw.put("aspect_ratio", Qwen2ParamUtils.wireValue(aspectRatio));
     raw.put("output_format", Qwen2ParamUtils.wireValue(outputFormat));
     raw.put("seed", Qwen2ParamUtils.wireValue(seed));
-    raw.put("enable_safety_checker", Qwen2ParamUtils.wireValue(enableSafetyChecker));
     raw.put("callback_url", Qwen2ParamUtils.wireValue(callbackUrl));
     return Qwen2ParamUtils.compact(raw);
   }
@@ -60,7 +57,6 @@ public final class EditImageParams {
     private String aspectRatio;
     private String outputFormat;
     private Integer seed;
-    private Boolean enableSafetyChecker;
     private String callbackUrl;
 
     private Builder() {}
@@ -105,12 +101,6 @@ public final class EditImageParams {
     /** Sets the random seed. */
     public Builder seed(int value) {
       this.seed = value;
-      return this;
-    }
-
-    /** Sets the content safety checker toggle. */
-    public Builder enableSafetyChecker(boolean value) {
-      this.enableSafetyChecker = value;
       return this;
     }
 

@@ -19,8 +19,6 @@ export interface TextToImageParams {
   /** Integer seed for reproducible results. */
   seed?: number;
   output_format?: OutputFormat;
-  /** Toggle content safety filtering. */
-  enable_safety_checker?: boolean;
   /** Webhook URL for async completion notifications. */
   callback_url?: string;
 }
@@ -36,8 +34,6 @@ export interface EditImageParams {
   output_format?: OutputFormat;
   /** Integer seed for reproducible results. */
   seed?: number;
-  /** Toggle content safety filtering. */
-  enable_safety_checker?: boolean;
   /** Webhook URL for async completion notifications. */
   callback_url?: string;
 }

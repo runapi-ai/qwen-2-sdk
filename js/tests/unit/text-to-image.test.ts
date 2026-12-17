@@ -24,7 +24,6 @@ describe('TextToImage', () => {
         aspect_ratio: '16:9',
         output_format: 'png',
         seed: 42,
-        enable_safety_checker: false,
       });
 
       expect(mockHttp.request).toHaveBeenCalledWith(
@@ -37,7 +36,6 @@ describe('TextToImage', () => {
             aspect_ratio: '16:9',
             output_format: 'png',
             seed: 42,
-            enable_safety_checker: false,
           },
         }
       );

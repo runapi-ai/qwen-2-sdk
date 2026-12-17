@@ -11,7 +11,6 @@ public final class TextToImageParams {
   private final String aspectRatio;
   private final Integer seed;
   private final String outputFormat;
-  private final Boolean enableSafetyChecker;
   private final String callbackUrl;
 
   private TextToImageParams(Builder builder) {
@@ -20,7 +19,6 @@ public final class TextToImageParams {
     this.aspectRatio = builder.aspectRatio;
     this.seed = builder.seed;
     this.outputFormat = builder.outputFormat;
-    this.enableSafetyChecker = builder.enableSafetyChecker;
     this.callbackUrl = builder.callbackUrl;
   }
 
@@ -42,7 +40,6 @@ public final class TextToImageParams {
     raw.put("aspect_ratio", Qwen2ParamUtils.wireValue(aspectRatio));
     raw.put("seed", Qwen2ParamUtils.wireValue(seed));
     raw.put("output_format", Qwen2ParamUtils.wireValue(outputFormat));
-    raw.put("enable_safety_checker", Qwen2ParamUtils.wireValue(enableSafetyChecker));
     raw.put("callback_url", Qwen2ParamUtils.wireValue(callbackUrl));
     return Qwen2ParamUtils.compact(raw);
   }
@@ -56,7 +53,6 @@ public final class TextToImageParams {
     private String aspectRatio;
     private Integer seed;
     private String outputFormat;
-    private Boolean enableSafetyChecker;
     private String callbackUrl;
 
     private Builder() {}
@@ -95,12 +91,6 @@ public final class TextToImageParams {
     /** Sets the output format. */
     public Builder outputFormat(String value) {
       this.outputFormat = value;
-      return this;
-    }
-
-    /** Sets the content safety checker toggle. */
-    public Builder enableSafetyChecker(boolean value) {
-      this.enableSafetyChecker = value;
       return this;
     }
 
